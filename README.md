@@ -5,6 +5,7 @@
 [![Install](https://img.shields.io/badge/Install-JetBrains%20Marketplace-000?logo=jetbrains)](https://plugins.jetbrains.com/plugin/35859-progress-touch-bar)
 [![JetBrains Marketplace](https://img.shields.io/jetbrains/plugin/v/35859-progress-touch-bar?label=Marketplace)](https://plugins.jetbrains.com/plugin/35859-progress-touch-bar)
 [![Downloads](https://img.shields.io/jetbrains/plugin/d/35859-progress-touch-bar)](https://plugins.jetbrains.com/plugin/35859-progress-touch-bar)
+[![Ko-fi](https://img.shields.io/badge/Ko--fi-Support%20me-FF5E5B?logo=ko-fi&logoColor=white)](https://ko-fi.com/darshitpp)
 
 ![Progress Touch Bar filling up while indexing, with percentage and a Hide button](screenshots/touchbar.gif)
 
@@ -46,5 +47,9 @@ If something fails, the plugin switches itself off until the IDE restarts and gi
 2. Search for `Progress Touch Bar`. The line "disabled for this session" has the cause and a stack trace; "started" or "not supported here" show whether the plugin is active.
 
 When reporting a problem, include those lines.
+
+## Support
+
+If the plugin is useful to you, you can [tip me on Ko-fi](https://ko-fi.com/darshitpp).
 
 [Contributing](CONTRIBUTING.md) · [Apache License 2.0](LICENSE)

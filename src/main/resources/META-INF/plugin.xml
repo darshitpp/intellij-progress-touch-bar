@@ -30,8 +30,10 @@
       <li>In <i>System Settings | Keyboard | Keyboard Shortcuts | Function Keys</i>, make sure the IDE isn't set to always
           show function keys.</li>
     </ul>
+    <p>Enjoying it? <a href="https://ko-fi.com/darshitpp">Buy me a coffee on Ko-fi</a>.</p>
     ]]></description>
     <change-notes><![CDATA[
+    <b>0.1.2</b> Added a Ko-fi support link to the description.<br/>
     <b>0.1.1</b> The Touch Bar uses your installed progress bar theme (Nyan, Mario, ...), animated. The bar appears after half a second; the delay and frame rate are adjustable in settings.<br/>
     <b>0.1.0</b> Initial release: progress bar, Hide button, optional percentage.
     ]]></change-notes>
